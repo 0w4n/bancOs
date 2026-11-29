@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "bancos-e6027",
+          "appId": "1:879857346494:android:0b2b9a7156df6bf0a0fbef",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "bancos-e6027",
+          "configurations": {
+            "android": "1:879857346494:android:0b2b9a7156df6bf0a0fbef",
+            "ios": "1:879857346494:ios:c573f576d3ac69bfa0fbef",
+            "macos": "1:879857346494:ios:c573f576d3ac69bfa0fbef",
+            "web": "1:879857346494:web:5996b7e6ea374a43a0fbef",
+            "windows": "1:879857346494:web:e60b265b14c1a708a0fbef"
+          }
+        }
+      }
+    }
+  }
+}

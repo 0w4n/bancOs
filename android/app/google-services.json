@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879857346494",
+    "project_id": "bancos-e6027",
+    "storage_bucket": "bancos-e6027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879857346494:android:0b2b9a7156df6bf0a0fbef",
+        "android_client_info": {
+          "package_name": "com.example.banc_os"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ_UWiCxqBiqVF2aQe7JMN5y8Ny5IR5WM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
